@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Australian Grand Prix
 DTSTART:20260315T070000Z
 DTEND:20260315T100000Z
-UID:4102e55d-9aed-4e60-9e99-b56ed2be46bc@big-events
+UID:bc7b3559-6388-4bec-9d41-2e770faa76bb@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Albert Park Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -20,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Chinese Grand Prix
 DTSTART:20260322T070000Z
 DTEND:20260322T100000Z
-UID:ce90536e-b573-4fdd-92b5-d14301edd59d@big-events
+UID:5e961e50-abd8-48d6-a2b7-a834ce203744@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Shanghai International Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Japanese Grand Prix
 DTSTART:20260405T050000Z
 DTEND:20260405T080000Z
-UID:b87ac6d9-3bb5-40d3-9f19-d8be924e61c8@big-events
+UID:d54f1669-c19f-41ca-8af0-125bb1b77707@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Suzuka Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Bahrain Grand Prix
 DTSTART:20260419T170000Z
 DTEND:20260419T200000Z
-UID:489b4020-dcbd-4802-9b54-2118ef50fb13@big-events
+UID:b2e80184-984c-4fd9-aeac-1ca8092e510a@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Bahrain International Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Saudi Arabian Grand Prix
 DTSTART:20260426T170000Z
 DTEND:20260426T200000Z
-UID:0aabcd49-d3b1-4963-bbc3-474248bde440@big-events
+UID:7f9ac8c6-fc39-4c4c-a850-aaf621f7116a@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Jeddah Corniche Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Miami Grand Prix
 DTSTART:20260510T200000Z
 DTEND:20260510T230000Z
-UID:9ca2651a-e4d2-491c-9bfc-13f3433eefc7@big-events
+UID:8ab51c1e-5851-46a2-80a3-d80f794fdaa1@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Miami International Autodrome
 URL:https://www.formula1.com/en/racing/2026.html
@@ -65,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Monaco Grand Prix
 DTSTART:20260524T200000Z
 DTEND:20260524T230000Z
-UID:726684f5-921d-460f-adaa-dbff746f3028@big-events
+UID:a26b9d32-d18c-48b5-a3e8-4596bcd93dd4@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuit de Monaco
 URL:https://www.formula1.com/en/racing/2026.html
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Spanish Grand Prix
 DTSTART:20260607T130000Z
 DTEND:20260607T160000Z
-UID:b64b8e30-d742-4148-beca-3ddd787a4afa@big-events
+UID:66dec566-7377-4195-99d1-5ba2d3a5214a@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuit de Barcelona-Catalunya
 URL:https://www.formula1.com/en/racing/2026.html
@@ -83,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Canadian Grand Prix
 DTSTART:20260614T130000Z
 DTEND:20260614T160000Z
-UID:edf46a0a-07c0-47c4-9eab-2e5092c0dc23@big-events
+UID:89624563-e0a3-4b89-9133-e90a8e61f32d@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuit Gilles Villeneuve
 URL:https://www.formula1.com/en/racing/2026.html
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Austrian Grand Prix
 DTSTART:20260628T130000Z
 DTEND:20260628T160000Z
-UID:7660b4f8-e8d7-4729-ba23-f03f1937086f@big-events
+UID:fe7bd1b8-e4cf-4f49-adf1-89e2227ee3b4@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Red Bull Ring
 URL:https://www.formula1.com/en/racing/2026.html
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] British Grand Prix
 DTSTART:20260705T140000Z
 DTEND:20260705T170000Z
-UID:f74cc27b-db46-4b60-ba8f-352107198a01@big-events
+UID:e8c75fc0-8960-4c77-a76d-bf2b541dd208@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Silverstone Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Dutch Grand Prix
 DTSTART:20260823T130000Z
 DTEND:20260823T160000Z
-UID:8aec9cec-efb3-4fa7-a1ce-d801a36bcee5@big-events
+UID:23874d26-f3ff-4cf9-b525-83b83ffd2704@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuit Zandvoort
 URL:https://www.formula1.com/en/racing/2026.html
@@ -119,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Italian Grand Prix
 DTSTART:20260906T130000Z
 DTEND:20260906T160000Z
-UID:5bbaf64b-ca61-4ba9-863d-e5498934e645@big-events
+UID:144e5800-0dd8-41b6-8bcf-0cd32b1a2148@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Autodromo Nazionale Monza
 URL:https://www.formula1.com/en/racing/2026.html
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Madrid Grand Prix
 DTSTART:20260913T130000Z
 DTEND:20260913T160000Z
-UID:d72c268d-040d-4395-a3b5-7deda1c70cd0@big-events
+UID:3ceb779a-ffc0-41cd-9b46-de34c7860481@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuito Urbano de Madrid
 URL:https://www.formula1.com/en/racing/2026.html
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Azerbaijan Grand Prix
 DTSTART:20260926T110000Z
 DTEND:20260926T140000Z
-UID:7e260a3b-eeec-4c2c-889d-625579091496@big-events
+UID:d94550aa-06d8-479d-a17f-96934a956207@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Baku City Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -146,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Singapore Grand Prix
 DTSTART:20261011T120000Z
 DTEND:20261011T150000Z
-UID:88e9f127-3935-4fde-8351-77564e7ae4f1@big-events
+UID:250185e0-3d67-4df9-9dc7-5466b21a1284@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Marina Bay Street Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] United States Grand Prix
 DTSTART:20261025T200000Z
 DTEND:20261025T230000Z
-UID:9b325658-4ee2-44fe-af24-eea38b58bf5f@big-events
+UID:3556d985-bd39-4e21-b8fb-b3602d917c6a@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Circuit of the Americas
 URL:https://www.formula1.com/en/racing/2026.html
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Mexico City Grand Prix
 DTSTART:20261101T200000Z
 DTEND:20261101T230000Z
-UID:f49d1b81-21b4-4639-8e3e-8a1b0ec48c96@big-events
+UID:1b11c26b-7f0e-448c-9d42-1691c3f41d2f@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Autodromo Hermanos Rodriguez
 URL:https://www.formula1.com/en/racing/2026.html
@@ -173,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] São Paulo Grand Prix
 DTSTART:20261108T170000Z
 DTEND:20261108T200000Z
-UID:ecddda8f-8910-42c4-a78e-e55f77a03605@big-events
+UID:39308c84-4e09-460b-8677-542c41610faf@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Autodromo Jose Carlos Pace
 URL:https://www.formula1.com/en/racing/2026.html
@@ -182,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Las Vegas Grand Prix
 DTSTART:20261121T040000Z
 DTEND:20261121T070000Z
-UID:f987f2c9-540d-4edf-b202-cb13bc994a06@big-events
+UID:5586c7f6-3b46-4fe8-ac28-f50c1233e947@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Las Vegas Strip Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Qatar Grand Prix
 DTSTART:20261129T160000Z
 DTEND:20261129T190000Z
-UID:613e832e-17a1-4d83-8909-253fc04981b1@big-events
+UID:e9be1f61-0948-482a-b392-671cc6ed8177@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Lusail International Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -200,7 +200,7 @@ BEGIN:VEVENT
 SUMMARY:[F1] Abu Dhabi Grand Prix
 DTSTART:20261206T130000Z
 DTEND:20261206T160000Z
-UID:4fb4cc20-ba8b-491b-a5ba-c6bbd99618a6@big-events
+UID:21c0ab43-3c47-49bf-8e1b-c017939d5d94@big-events
 DESCRIPTION:2026 F1 Season
 LOCATION:Yas Marina Circuit
 URL:https://www.formula1.com/en/racing/2026.html
@@ -209,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:[Ubisoft] Tom Clancy's Rainbow Six Mobile -- Launch Day
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-UID:6dc72220-e9c4-4f10-abfe-f6686cffe7d4@big-events
+UID:522e84dc-6c79-4500-89c0-729bf4fc32c8@big-events
 DESCRIPTION:Developer: Ubisoft Montreal\nPublisher: Ubisoft\nPlatforms: iO
  S \, DROID
 URL:https://en.wikipedia.org/wiki/2027_in_video_games
@@ -218,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open -- R1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270120
-UID:6d0c67a5-839d-4099-a845-2db9254e3fbb@big-events
+UID:c64e47ea-f38a-4f2b-8921-02fc3e274b8f@big-events
 DESCRIPTION:Australian Open R1 -- all courts
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open -- R2
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270122
-UID:ed9a4c2c-9419-42f6-8e4d-e6c00d593d4b@big-events
+UID:089f5aaf-ef89-483f-a09d-d6ddd656a03c@big-events
 DESCRIPTION:Australian Open R2 -- all courts
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -236,7 +236,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open -- R3
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
-UID:c76449d8-19d4-481a-a210-0041bceb0b71@big-events
+UID:bc474966-b418-46d2-ae17-27d48e410847@big-events
 DESCRIPTION:Australian Open R3 -- all courts
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open -- R4
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270126
-UID:c2d00db0-5efa-4cb8-8abc-f0a2a87ff675@big-events
+UID:28e4eab4-73be-4a16-8d78-b748ce89b642@big-events
 DESCRIPTION:Australian Open R4 -- all courts
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -254,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open QF (Women's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270126T110000
 DTEND;TZID=Australia/Melbourne:20270126T140000
-UID:71683f05-947c-4af3-9714-24408e58370c@big-events
+UID:4b26ead1-2b8a-4a2f-9ac0-6df69e3f2f18@big-events
 DESCRIPTION:Quarterfinal
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open QF (Men's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270127T120000
 DTEND;TZID=Australia/Melbourne:20270127T150000
-UID:a4fa5049-16c9-406d-b814-606af5a9f1e7@big-events
+UID:ca86113f-064c-4d92-8faa-db5d466f399f@big-events
 DESCRIPTION:Quarterfinal
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -272,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open SF (Women's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270128T110000
 DTEND;TZID=Australia/Melbourne:20270128T140000
-UID:a9215873-5d8c-4b78-8529-1cb4c953fe6c@big-events
+UID:74391310-30fa-4cf7-a536-1c2a8224d922@big-events
 DESCRIPTION:Women's SF
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -281,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open SF (Men's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270129T120000
 DTEND;TZID=Australia/Melbourne:20270129T150000
-UID:258c9ff3-17c4-4eee-88f4-ea42e2eed9da@big-events
+UID:0f54f20f-02c2-4556-9ac2-8bdee2a00ccb@big-events
 DESCRIPTION:Men's SF
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -290,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open Final (Women's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270130T190000
 DTEND;TZID=Australia/Melbourne:20270130T220000
-UID:5cbcd38f-a09e-49f9-a743-3c6f837e4cbd@big-events
+UID:21f491d9-ec6d-48b8-b22b-97ed6a5d1e81@big-events
 DESCRIPTION:Women's Final
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -299,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:[UFC] UFC 336
 DTSTART;TZID=America/New_York:20270130T220000
 DTEND;TZID=America/New_York:20270131T010000
-UID:74a584e6-4916-4423-b759-103dbfbda58a@big-events
+UID:abad64c7-7ffe-4a7b-8e69-5e7513e59f04@big-events
 DESCRIPTION:Main card: 10:00 PM ET
 LOCATION:Jan 30\, 2027
 URL:https://en.wikipedia.org/wiki/List_of_UFC_events
@@ -308,7 +308,7 @@ BEGIN:VEVENT
 SUMMARY:[Tennis] Australian Open Final (Men's) -- TBD
 DTSTART;TZID=Australia/Melbourne:20270131T200000
 DTEND;TZID=Australia/Melbourne:20270131T230000
-UID:4766733d-a161-4c2d-930a-de59153d0429@big-events
+UID:3f06bea4-f4a2-4666-8bba-7de8e108a16a@big-events
 DESCRIPTION:Men's Final
 LOCATION:Melbourne Park\, Melbourne\, Australia
 URL:https://en.wikipedia.org/wiki/2027_Australian_Open
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:[UFC] UFC 337
 DTSTART;TZID=America/New_York:20270220T220000
 DTEND;TZID=America/New_York:20270221T010000
-UID:4ebcdd57-f6f2-4859-82ee-c695ec220b80@big-events
+UID:06e68f1b-4a0f-4d88-b1eb-49041af66b21@big-events
 DESCRIPTION:Main card: 10:00 PM ET
 LOCATION:Feb 20\, 2027
 URL:https://en.wikipedia.org/wiki/List_of_UFC_events
@@ -326,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:[UFC] UFC 338
 DTSTART;TZID=America/New_York:20270313T220000
 DTEND;TZID=America/New_York:20270314T010000
-UID:cd25ee21-3533-461a-97fe-4cd5ae4c910b@big-events
+UID:f1a665ab-e85e-4f9b-aad2-d7b659538050@big-events
 DESCRIPTION:Main card: 10:00 PM ET
 LOCATION:Mar 13\, 2027
 URL:https://en.wikipedia.org/wiki/List_of_UFC_events
@@ -335,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:[NBA] NBA Season 2027-2028 Begins
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
-UID:48ed2d76-6c03-44f0-9012-db0720b9f1e9@big-events
+UID:ed54c0d6-e5ff-4793-a061-0c66449d3b83@big-events
 DESCRIPTION:NBA Regular Season 2027-2028 opening night
 LOCATION:USA
 URL:https://en.wikipedia.org/wiki/2027%E2%80%9328_NBA_season
